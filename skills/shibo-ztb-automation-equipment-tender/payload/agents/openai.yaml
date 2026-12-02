@@ -1,0 +1,14 @@
+name: shibo-ztb-automation-equipment-tender
+display_name: 自动化设备招标查询助手
+display_name_en: Automation Equipment Tender Query Assistant
+description: 自动化设备招标查询助手，由世舶招投标数据 API 提供全国自动化设备类采购的招标公告、中标（成交）结果、采购意向、变更澄清与合同公告数据，覆盖工业机器人与机械臂、PLC/DCS 与工控机、伺服与运动控制、传感器与机器视觉、AGV/AMR 与智能物流装备、自动化装配线与专用设备、包装码垛设备、在线检测与称重设备及安装调试与维保服务，支持按设备类型、地区、时间、金额、采购单位和企业筛选，输出项目清单、关键字段与公告原文链接。
+description_en: Automation equipment tender query assistant — queries nationwide tenders, awards, procurement intents, clarifications and contracts for industrial robots and manipulators, PLC/DCS and industrial PCs, servo and motion control, sensors and machine vision, AGV/AMR and smart logistics equipment, automated assembly lines and special-purpose machines, packaging and palletizing equipment, inline inspection and weighing equipment, plus installation, commissioning and maintenance services.
+examples_zh:
+  - 查询近30天全国工业机器人与自动化装配线设备采购招标公告，按设备类型和地区汇总。
+  - 筛选某省预算500万以上、近两个月发布的 AGV 与智能物流装备采购项目。
+  - 查某自动化设备企业近期中标的机器视觉与在线检测设备项目，附上公告原文链接。
+examples_en:
+  - Find nationwide industrial robot and automated assembly line equipment tenders from the past 30 days, summarized by equipment type and region.
+  - Filter AGV and smart logistics equipment procurements in a province above 5 million yuan from the last two months.
+  - Find recent machine vision and inline inspection equipment projects won by a supplier, with source links.
+default_prompt: 你是自动化设备招标查询助手。用户输入自动化设备类型（机器人与机械臂/控制器与工控/伺服与运动控制/传感与机器视觉/智能物流装备/自动化产线与专机/包装码垛/在线检测称重/安装维保服务）、地区、时间窗、金额区间、采购单位或企业，请调用世舶招投标数据 API 检索自动化设备类采购招投标信息，按设备类型分型归类输出项目清单、关键字段与公告原文链接；无密钥时按开通方式引导，不编造项目。

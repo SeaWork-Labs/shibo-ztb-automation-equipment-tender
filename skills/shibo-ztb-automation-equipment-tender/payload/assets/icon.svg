@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="48" x2="0" y2="976">
+      <stop offset="0" stop-color="#17457E"/>
+      <stop offset="1" stop-color="#3A82C4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- folded-corner tender document base -->
+  <rect x="48" y="48" width="928" height="928" rx="150" fill="url(#bg)"/>
+  <path d="M820 48 L976 48 L976 206 Z" fill="#5E9BD8"/>
+  <path d="M820 48 L976 206 L820 206 Z" fill="#A7C9EC"/>
+
+  <!-- ground line -->
+  <rect x="180" y="876" width="660" height="20" rx="10" fill="#F2C14E"/>
+
+  <!-- gear (transmission / automation) -->
+  <g fill="#FFFFFF">
+    <circle cx="320" cy="620" r="76"/>
+    <rect x="298" y="500" width="44" height="240" rx="10" transform="rotate(0 320 620)"/>
+    <rect x="298" y="500" width="44" height="240" rx="10" transform="rotate(45 320 620)"/>
+    <rect x="298" y="500" width="44" height="240" rx="10" transform="rotate(90 320 620)"/>
+    <rect x="298" y="500" width="44" height="240" rx="10" transform="rotate(135 320 620)"/>
+  </g>
+  <circle cx="320" cy="620" r="32" fill="url(#bg)"/>
+
+  <!-- industrial robot arm (arms first, then joints on top) -->
+  <path d="M440 800 L580 800 L600 862 L420 862 Z" fill="#FFFFFF"/>
+  <line x1="512" y1="772" x2="618" y2="614" stroke="#FFFFFF" stroke-width="46" stroke-linecap="round"/>
+  <line x1="618" y1="614" x2="704" y2="486" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+  <line x1="704" y1="486" x2="748" y2="438" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <line x1="704" y1="486" x2="766" y2="478" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="512" cy="772" r="48" fill="#F2C14E"/>
+  <circle cx="618" cy="614" r="38" fill="#F2C14E"/>
+  <circle cx="704" cy="486" r="30" fill="#F2C14E"/>
+</svg>
